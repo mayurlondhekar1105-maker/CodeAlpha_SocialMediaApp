@@ -1,0 +1,76 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Aarya Sen",
+      "username": "aarya",
+      "bio": "Frontend learner, coffee fan, and UI experimenter.",
+      "avatar": "AS"
+    },
+    {
+      "id": 2,
+      "name": "Kabir Rao",
+      "username": "kabir",
+      "bio": "Building tiny apps and learning backend APIs.",
+      "avatar": "KR"
+    },
+    {
+      "id": 3,
+      "name": "Mira Shah",
+      "username": "mira",
+      "bio": "Design student sharing daily product ideas.",
+      "avatar": "MS"
+    }
+  ],
+  "posts": [
+    {
+      "id": 1,
+      "userId": 1,
+      "content": "Started building a mini social media app today. The feed already feels alive.",
+      "createdAt": "2026-06-28T07:15:00.000Z",
+      "likes": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "content": "APIs make much more sense when the UI actually depends on them.",
+      "createdAt": "2026-06-28T07:35:00.000Z",
+      "likes": [
+        1
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "id": 1,
+      "postId": 1,
+      "userId": 3,
+      "text": "Nice! Add follow suggestions next.",
+      "createdAt": "2026-06-28T07:25:00.000Z"
+    },
+    {
+      "id": 2,
+      "postId": 2,
+      "userId": 1,
+      "text": "Exactly. Full stack clicks when both sides talk.",
+      "createdAt": "2026-06-28T07:45:00.000Z"
+    }
+  ],
+  "follows": [
+    {
+      "followerId": 1,
+      "followingId": 2
+    },
+    {
+      "followerId": 2,
+      "followingId": 1
+    },
+    {
+      "followerId": 3,
+      "followingId": 1
+    }
+  ]
+}

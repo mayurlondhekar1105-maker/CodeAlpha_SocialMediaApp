@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LinkNest Social</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <p class="eyebrow">Mini Social Platform</p>
+      <h1>LinkNest</h1>
+    </div>
+    <label class="active-user"><span>Posting as</span><select id="activeUser"></select></label>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <section class="panel">
+        <h2>Create Profile</h2>
+        <form id="profileForm" class="stack">
+          <input id="newName" type="text" placeholder="Full name" required>
+          <input id="newUsername" type="text" placeholder="Username" required>
+          <textarea id="newBio" rows="3" placeholder="Short bio"></textarea>
+          <button type="submit">Create</button>
+        </form>
+      </section>
+      <section class="panel">
+        <h2>Profiles</h2>
+        <div id="profiles" class="profile-list"></div>
+      </section>
+    </aside>
+
+    <section class="feed">
+      <form id="postForm" class="composer">
+        <textarea id="postContent" rows="4" placeholder="Share something with your network..." required></textarea>
+        <button type="submit">Publish Post</button>
+      </form>
+      <div id="posts" class="posts"></div>
+    </section>
+  </main>
+
+  <template id="postTemplate">
+    <article class="post">
+      <div class="post-head"><div class="avatar"></div><div><h3></h3><p></p></div></div>
+      <p class="post-body"></p>
+      <div class="post-actions"><button class="like-btn" type="button"></button><span class="comment-count"></span></div>
+      <div class="comments"></div>
+      <form class="comment-form"><input type="text" placeholder="Write a comment..." required><button type="submit">Comment</button></form>
+    </article>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>
